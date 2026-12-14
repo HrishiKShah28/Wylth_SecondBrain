@@ -1,28 +1,34 @@
-# 02. Knowledge Synthesis Prompts Used
+# 02. Knowledge Activation & Synthesis Prompts
 
-This file records the synthesis rules and structuring prompts applied to convert raw research into the modular `WYLTH_SECOND_BRAIN/` knowledge base.
+This document records the prompt used to activate and validate the uploaded knowledge base inside the Claude Project before generating any marketing concepts or scripts.
 
-## 1. Master Synthesis & Epistemic Separation Directive
+---
 
-> **Purpose:** Ensure every knowledge file separates verified facts from industry research, reasonable inferences, and creative suggestions, with zero fabricated metrics.
+## Knowledge Activation & Validation Prompt
 
-**Directive Applied:**
-- For every Wylth feature, document: (1) Feature name, (2) What it actually does, (3) Which MFD problem it addresses, (4) How the MFD benefits, (5) How the end investor/client benefits, (6) Source URL, and (7) Verification status (`Verified`, `Inferred`, or `Unclear`).
-- Do not invent features, numerical ROI claims (hours saved, AUM % lift), or customer testimonials.
-- Separate distributor operational problems, distributor business-growth problems, and end-investor experience problems.
-- Do not generalize solo/small independent MFDs and large corporate distributors as identical.
+```text
+Your role is to operate as the Wylth AI Marketing Second Brain.
 
-## 2. Feature-to-Problem Mapping & Value Proposition Synthesis
+I have uploaded the research and knowledge documents into this project's knowledge base.
+Before we create any marketing content, perform a knowledge activation and validation exercise.
 
-> **Purpose:** Translate technical Wylth modules (`Research 360`, `Place Order 2.0`, `Wylth Studio`, `Robo Web & App`, `Wylth AI & Client Pulse`, `Wylth Pro`) into human and business outcomes for Indian MFDs.
+Complete the following:
+1. Explain what Wylth does and its positioning in the Indian mutual fund distribution ecosystem.
+2. Describe the ideal Mutual Fund Distributor (MFD) customer persona.
+3. Identify the five most important day-to-day problems faced by MFDs.
+4. Map each problem to the relevant verified Wylth product capability.
+5. Identify the three strongest emotional and business outcomes Wylth can communicate.
+6. List all product claims that are verified and all claims that must not be made without further evidence.
+7. Explain Kallaway's three-hook framework using the knowledge available.
+8. Explain the second-brain workflow documented in the reference material.
+9. Identify any contradictions, missing information or unsupported claims in the uploaded knowledge.
 
-**Directive Applied:**
-- Map each verified feature across: `Problem Before Wylth` -> `Workflow With Wylth` -> `Practical Benefit to MFD` -> `Benefit to End Investor` -> `Honest Marketing Message`.
-- Identify the top 3–5 most compelling problems Wylth solves and distill them into evidence-backed messaging pillars (`06_VALUE_PROPOSITION_AND_MESSAGING.md`).
+IMPORTANT:
+- Use the uploaded project knowledge as your primary source.
+- Reference the relevant document for each important finding.
+- Never invent product features, customer testimonials, statistics or business outcomes.
+- Clearly distinguish verified facts from assumptions and creative recommendations.
 
-## 3. Compliance & Claims Guardrail Synthesis
-
-> **Purpose:** Create a single source of truth (`11_VERIFIED_CLAIMS_AND_RESTRICTIONS.md`) so future Claude chats never hallucinate or violate SEBI/AMFI norms.
-
-**Directive Applied:**
-- Categorize all claims into: Safe/Verified, Requires Verification, Prohibited (invented ROI/testimonials/unverified features), and SEBI/AMFI Advertising Considerations.
+Do not generate the final reel script yet.
+At the end, give me a knowledge-readiness assessment and identify what additional information would improve the final reel.
+```

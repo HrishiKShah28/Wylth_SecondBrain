@@ -1,33 +1,61 @@
-# 03. Claude Setup Prompt & Activation Workflow
+# 03. Claude Setup & Reel Generation Prompts
 
-This file records the exact setup prompt and activation workflow for configuring the **Claude Project** once you upload the knowledge base.
+This document records the Claude Project configuration reference and the creative/production prompts used to develop and produce the final 30–45 second reel.
 
-## 1. Custom Instructions Setup
-Paste the contents of [CLAUDE_PROJECT_INSTRUCTIONS.md](../claude-setup/CLAUDE_PROJECT_INSTRUCTIONS.md) directly into the Claude Project's **Custom Instructions** box.
+---
 
-## 2. First Activation Prompt (To Use After Uploading Files)
+## 1. Claude Project Configuration
 
-Paste this prompt as your first message inside the new Claude Project to verify that Claude has indexed all files and understands the routing rules:
+1. Paste the contents of [CLAUDE_PROJECT_INSTRUCTIONS.md](../claude-setup/CLAUDE_PROJECT_INSTRUCTIONS.md) into the Claude Project's **Custom Instructions** field.
+2. Upload all Markdown files from `knowledge-base/` and [PROJECT_CONTEXT.md](../claude-setup/PROJECT_CONTEXT.md) into **Project Knowledge**.
+
+---
+
+## 2. Reel Concept Development Prompt
 
 ```text
-Review all uploaded files in Project Knowledge. Confirm that you can access:
-1. Wylth's verified product features (02_WYLTH_PRODUCT_FEATURES.md)
-2. Indian MFD workflows and pain points (03_MFD_PERSONA_AND_WORKFLOWS.md, 04_MFD_PAIN_POINTS.md)
-3. Kallaway's 3-hook framework (08_KALLAWAY_HOOK_FRAMEWORK.md)
-4. Our strict verification and SEBI/AMFI restrictions (11_VERIFIED_CLAIMS_AND_RESTRICTIONS.md)
+Using the activated Wylth Second Brain and its verified-claims restrictions, develop 4 distinct reel concepts for the Wylth assignment.
 
-Summarize in 5 bullet points the strongest evidence-backed angle for a 30–45 second reel on how Wylth changes an MFD's life, citing the exact source files. Do not write the final script yet—wait for my go-ahead.
+The reel must be 30–45 seconds long and target Indian mutual fund distributors (MFDs).
+
+Main Objective:
+Show how Wylth can improve an MFD's working life by addressing fragmented workflows, scattered tools, client management, and professional digital presence.
+
+For each concept, provide:
+1. Core idea: One sentence describing the concept.
+2. Visual hook: What the viewer sees in the first 1–3 seconds (practical to film or create).
+3. Spoken hook: The exact first sentence spoken by the presenter.
+4. Text hook: Short on-screen text, ideally 3–7 words.
+5. Hook alignment: Explain how all three hooks communicate the same idea.
+6. Story progression: Explain what happens throughout the remaining 30–45 seconds.
+7. Wylth product proof: Identify the specific verified Wylth features shown or mentioned.
+8. Closing line and CTA: A memorable ending that encourages MFDs to explore Wylth.
+
+Creative Requirements:
+- Make the concepts feel like professional, modern fintech advertisements, not generic corporate presentations.
+- Use relatable Indian MFD situations.
+- Avoid generic openings such as "Are you tired of..." or "In today's fast-paced world..."
+- Use emotional storytelling, visual contrast, and strong curiosity.
+- Make the product central to the story, combining unified workflows with the MFD's own-brand experience.
+- Do not invent product features, customer testimonials, statistics, ROI, or performance guarantees.
+- Do not claim Wylth automates CAMS/KFintech mailbacks or SIP-bounce handling.
+- Clearly label any proposed visuals that require actual Wylth screenshots or footage.
+
+At the end, rank the four concepts and recommend the strongest one for the assignment. Do not write the complete final script yet.
 ```
 
-## 3. Next-Phase Reel Generation Prompt (For Objective 2 — When Ready)
+---
 
-When you are ready to move to Objective 2 (creating the 30–45 second reel), use this prompt inside the Claude Project:
+## 3. Production & Visual Synchronization Direction Prompt
+
+*(Formalised from the creative direction provided after selecting the top-ranked concept)*
 
 ```text
-Using 06_VALUE_PROPOSITION_AND_MESSAGING.md, 07_CUSTOMER_LANGUAGE_AND_INSIGHTS.md, 08_KALLAWAY_HOOK_FRAMEWORK.md, and 11_VERIFIED_CLAIMS_AND_RESTRICTIONS.md, generate 3 distinct 30–45 second reel concepts for how Wylth changes an Indian MFD's life.
+Produce the 40-second promotional reel in English using clear, natural, and professional phrasing—avoiding generic or overly synthetic AI-sounding copy.
 
-For each concept:
-- Open with Kallaway's 3 synchronized hooks: Visual Hook, Text Hook, and Spoken Hook (0–3s).
-- Include the body (3–35s) and CTA (35–45s) with beat-by-beat visual directions.
-- Cite only verified Wylth capabilities and avoid any prohibited ROI numbers or SEBI/AMFI violations.
+Use the attached Wylth product screen recording (and verified visuals from https://www.wylth.com/ or official Wylth demo videos where needed) rather than playing raw footage end-to-end:
+- Select and crop the strongest product frames from the screen recording so interface details are crisp and readable on mobile.
+- Synchronise a natural-sounding AI voiceover precisely with each visual beat and transition.
+- Ensure smooth, purposeful transitions between the fragmented MFD workflow, the Wylth product demonstration, and the own-brand client experience.
+- Open with Kallaway's aligned three-hook stack (visual, spoken, and text hooks) and verify every on-screen and spoken claim against the Second Brain knowledge base.
 ```
