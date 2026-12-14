@@ -1,28 +1,52 @@
 # 08. Kallaway's Three-Hook Framework
 
-> **Verification Note:** Direct playback/transcript of Kallaway's YouTube video (`https://www.youtube.com/watch?v=onQoYdxWXdA`) was not accessible in this environment. The framework below is documented from verified secondary breakdowns and summaries of Kallaway's Triple Hook Method.
+> **Verification Note:** Verified directly from the full transcript of Kallaway's video (`https://www.youtube.com/watch?v=onQoYdxWXdA`).
 
 ## 1. Core Concept: The First 1–3 Seconds
 
-According to Kallaway's short-form video methodology, the opening 1–3 seconds determine whether a viewer stops scrolling or swipes away. Rather than relying on a single clever opening line, high-performing hooks synchronize **three distinct layers** simultaneously:
+According to Kallaway's hook framework, most short-form videos fail in the opening 1–3 seconds because of **four core mistakes**. Fixing them ensures viewers lift their thumb off the scroll, understand the topic immediately, and feel compelled to watch the rest of the video.
 
-1. **Visual Hook:** What the viewer *sees* in the very first frame (e.g., striking contrast, unexpected movement, a relatable chaotic desk/screen, or a sharp visual metaphor). Its job is to **arrest the scroll** before the brain even processes audio.
-2. **Text Hook:** Bold, concise on-screen text (typically 3–7 words) placed in the safe center/upper-third zone. Its job is to **guarantee comprehension on mute** and frame the core tension or promise immediately.
-3. **Spoken Hook:** The first 1–2 sentences spoken out loud. Kallaway's structure often pairs a **Context Lean** (orienting the viewer quickly) with a **Scroll-Stopping Interjection** (creating curiosity or challenging a default assumption). Its job is to **lock in attention and bridge into the story**.
+## 2. Kallaway's Four Hook Mistakes & How to Fix Them
 
-## 2. The Synchronization Rule (Avoiding "Hook Misalignment")
+### Mistake 1: Lack of "Single Subject, Single Question" Clarity
+- **The Mistake:** Opening with a vague line where viewers split into different interpretations or don't know what the video is about (e.g., *"Here are the three ways I grew the most last year"*—mindset growth? business growth? muscle growth?).
+- **The Fix:** Never assume the viewer has prior context. The opening 1–2 sentences must focus on **one unmistakable subject** and plant **one single curiosity question** in every viewer's mind (e.g., *"How is this possible?"*, *"What are the methods?"*).
+- **Writing Style:** Write at a 5th-grade vocabulary level, in active voice, punchy, with zero extra filler words.
 
-- All three hooks must point at the **exact same idea**.
-- If the visual shows one thing, the text says something vague, and the spoken hook talks about something else, the viewer experiences cognitive friction and scrolls past.
-- **Aligned Example Pattern (for Wylth/MFD context — Creative Suggestion):**
-  - *Visual:* Split-screen or rapid cut from a chaotic desk/laptop with 10 open tabs & Excel sheets to a clean, calm single dashboard/phone.
-  - *Text:* "10 tabs vs. 1 Wylth." (or "Why MFDs burn out at 100 clients")
-  - *Spoken:* "If you're a mutual fund distributor still running your day out of Excel and five portals, you're doing two jobs for the price of one."
+### Mistake 2: 3-Hook Misalignment
+- **The Mistake:** Showing one thing visually, saying another verbally, and writing something slightly different in on-screen text—forcing the viewer's brain to freeze and decode the mismatch.
+- **The Fix:** Synchronize all **three hook layers** so they communicate the **exact same idea**:
+  1. **Visual Hook:** What is shown on screen in the first 1–2 seconds.
+  2. **Spoken Hook:** What is said verbally by the presenter/voiceover.
+  3. **Text Hook:** Bold title text placed on top of the visuals (essential in addition to captions so viewers on mute grasp the premise instantly).
 
-## 3. How to Evaluate a Hook (Checklist)
+### Mistake 3: Visuals Don't Stun ("Scroll-Stopping Visuals")
+- **The Mistake:** Blending into the sea of normal category content so viewers scroll past before processing the audio.
+- **The Fix:** Create visual contrast in the first 1–2 seconds using one of four approaches:
+  1. An attractive or unique-looking presenter/subject.
+  2. A recognizable person, brand, or interface.
+  3. **Atypical visuals** that contrast against normal feeds (e.g., rapid split-screen chaos vs. clean UI).
+  4. An **atypical visual format or layout** (e.g., negative space, framing devices, bold visual transitions).
 
-- [ ] **Scroll-Stop (Visual):** Would a busy MFD notice the first frame on a silent phone feed?
-- [ ] **Mute-Proof (Text):** Does the on-screen text alone communicate who this is for and why it matters?
-- [ ] **Curiosity/Tension (Spoken):** Does the opening line name a real, specific pain or contrast without sounding like a generic ad?
-- [ ] **Zero Misalignment:** Do Visual, Text, and Spoken reinforce the exact same single premise?
-- [ ] **Speed:** Does the entire 3-hook stack land within the first **3 seconds**?
+### Mistake 4: Guessing vs. Iterating on Proven Patterns
+- **The Mistake:** Inventing hook structures from scratch every time instead of studying what already retains viewers in your niche.
+- **The Fix:** Extract proven hook structures from top-performing content in the category and adapt them to your specific subject.
+
+## 3. Kallaway's 7-Step Hookwriting Process
+
+1. **Pick one crystal-clear subject** for the video.
+2. **Decide the single curiosity question** you want to plant in the viewer's mind.
+3. **Plan the visual hook early** (like deciding title + thumbnail before filming).
+4. **Write the spoken hook** (1–3 punchy sentences, active voice, 5th-grade vocabulary).
+5. **Run the Single Subject, Single Question gut check**—rewrite if anything is ambiguous.
+6. **Build the visual + text hook in the editor** and align all three layers.
+7. **Final 4-question audit:** Is the subject unmistakable? Is the planted question clear? Are Visual, Text, and Spoken 100% aligned? Does it make you curious for the next sentence?
+
+## 4. Applied Example (Wylth / MFD Reel)
+
+- **Subject:** Indian MFDs juggling scattered tools behind the scenes.
+- **Planted Question:** *"How can an MFD run everything cleanly under one brand?"*
+- **Aligned 3-Hook Stack:**
+  - *Visual:* Rapid, chaotic split of scattered tabs/spreadsheets/portals contrasting with a clean single interface.
+  - *Text:* `"10 TABS. ONE MFD."`
+  - *Spoken:* `"Your clients see one clean experience. You're managing everything behind it."`

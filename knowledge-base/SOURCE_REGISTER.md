@@ -6,9 +6,9 @@ This register logs all sources consulted while building the Wylth AI Marketing S
 
 | Reference | URL | Source Type | Access & Verification Status | Information Obtained |
 | :--- | :--- | :--- | :--- | :--- |
-| Kallaway on Hooks | https://www.youtube.com/watch?v=onQoYdxWXdA | YouTube Video | **Partially Verified (Secondary Summaries Only).** Direct video playback/transcript was not accessible in this environment; framework details were verified via web search summaries and breakdowns of Kallaway's hook methodology. | 3-hook alignment (Visual, Text, Spoken), Context Lean, Scroll-Stopping Interjection, synchronization rule. |
+| Kallaway on Hooks | https://www.youtube.com/watch?v=onQoYdxWXdA | YouTube Video | **Verified (Full Video Transcript Reviewed).** | 4 Hook Mistakes (Single Subject/Single Question, 3-Hook Misalignment, Visuals Don't Stun, Guessing vs. Iterating) and 7-Step Hookwriting Process. |
 | Nate Herk Channel | https://www.youtube.com/@nateherk | YouTube Channel | **Partially Verified (Secondary Summaries Only).** Channel metadata and framework summaries accessed via web search. | Overview of Nate Herk's AI Automation & Claude Second Brain content. |
-| Nate Herk Example 1 | https://www.youtube.com/watch?v=yysILVsfLFM | YouTube Video | **Partially Verified (Secondary Summaries Only).** Direct video playback/transcript was not accessible; core concepts verified via web search references to video ID `yysILVsfLFM`. | Four Cs framework (Context, Connections, Capabilities, Cadence), routing trees, `CLAUDE.md` structure. |
+| Nate Herk Example 1 | https://www.youtube.com/watch?v=yysILVsfLFM | YouTube Video | **Verified (Full Video Transcript Reviewed).** | Four Cs framework (Context+Connections = Second Brain; Capabilities+Cadence = AI OS), `CLAUDE.md`/`AGENTS.md` routing map, 3 Second Brain tests, `/onboard`, `/audit`, `/level-up`, `grill-me`, `LLM wiki`. |
 | Nate Herk Example 2 | https://www.youtube.com/watch?v=9KOtMsZ9I28 | YouTube Video | **Partially Verified (Secondary Summaries Only).** Direct video playback/transcript was not accessible; core concepts verified via web search references to video ID `9KOtMsZ9I28`. | Multi-layer Claude Second Brain architecture (Obsidian/Markdown vaults, Claude Projects/Code, modular folders). |
 
 ## 2. Wylth Primary & Secondary Sources (Phase 2)
@@ -30,7 +30,7 @@ This register logs all sources consulted while building the Wylth AI Marketing S
 
 ## 4. Verification Gaps
 
-1. **Direct Video Transcripts:** None of the four YouTube URLs could be watched or transcribed directly; details rely on indexed summaries and framework breakdowns.
+1. **Remaining Video Transcripts:** Nate Herk's second example video (`9KOtMsZ9I28`) and channel overview (`@nateherk`) rely on indexed summaries; Kallaway (`onQoYdxWXdA`) and Nate Herk (`yysILVsfLFM`) were verified via full transcripts.
 2. **Exact Wylth Pricing & Tier Matrix:** Publicly available pricing details are limited to third-party estimates; Wylth requires booking a demo for exact quotes.
 3. **Internal Metrics & Case Studies:** No verified Wylth customer testimonials, exact hours saved, or AUM growth percentages were found in primary sources and therefore none are claimed.
 4. **Specific AI & CRM Technical Limits:** Exact LLM/model architecture behind Wylth AI and exact onboarding turnaround times are not publicly documented.
